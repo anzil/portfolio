@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Software and Open Science | Andreas Zilian</title>
+<meta name="author" content="Andreas Zilian">
+<meta name="description" content="Academic portfolio of Andreas Zilian,
+Full Professor of Mechanics and Structural Analysis at the University of
+Luxembourg: research, software, teaching, supervision, funding and
+publications.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research Software and Open Science | Andreas
+Zilian">
+<meta property="og:description" content="Academic portfolio of Andreas
+Zilian, Full Professor of Mechanics and Structural Analysis at the
+University of Luxembourg: research, software, teaching, supervision,
+funding and publications.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="layout">
+
+<header class="sidebar">
+<a class="brand" href="index.html">
+<span class="brand-name">Andreas Zilian</span>
+<span class="brand-role">Professor of Mechanics and Structural
+Analysis</span>
+<span class="brand-role">University of Luxembourg</span>
+</a>
+<nav class="pages" aria-label="Pages">
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="cv.html">Curriculum Vitae</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="software.html" aria-current="page">Software and Open
+Science</a></li>
+<li><a href="teaching.html">Teaching</a></li>
+<li><a href="supervision.html">Doctoral Supervision</a></li>
+<li><a href="team.html">Team</a></li>
+<li><a href="funding.html">Funding</a></li>
+<li><a href="collaborations.html">Collaborations</a></li>
+<li><a href="service.html">Service and Leadership</a></li>
+<li><a href="publications.html">Publications</a></li>
+<li><a href="cv_narrative.html">Narrative Profile</a></li>
+</ul>
+</nav>
+<p class="downloads"><a href="pdf/portfolio_zilian.pdf">Complete portfolio (PDF)</a></p>
+</header>
+
+<main id="content">
+<header class="page-header">
+<h1>Research Software and Open Science</h1>
+<p class="page-meta">Andreas Zilian · Status: December
+2026 · <a href="pdf/software.pdf">This page as PDF</a></p>
+</header>
+<div class="page with-toc">
+<nav class="toc" aria-label="On this page">
+<p class="toc-title">On this page</p>
+<ul>
+<li><a href="#open-science-in-practice"
+id="toc-open-science-in-practice">Open Science in Practice</a></li>
+<li><a href="#dolfiny" id="toc-dolfiny">dolfiny</a>
+<ul>
+<li><a href="#functionality-by-research-theme"
+id="toc-functionality-by-research-theme">Functionality by research
+theme</a></li>
+</ul></li>
+<li><a href="#companion-packages" id="toc-companion-packages">Companion
+Packages</a></li>
+<li><a href="#contributions-to-the-fenics-project"
+id="toc-contributions-to-the-fenics-project">Contributions to the FEniCS
+Project</a></li>
+<li><a href="#presentations-at-fenics-conferences"
+id="toc-presentations-at-fenics-conferences">Presentations at FEniCS
+Conferences</a></li>
+<li><a href="#software-for-teaching"
+id="toc-software-for-teaching">Software for Teaching</a></li>
+<li><a href="#software-citations" id="toc-software-citations">Software
+Citations</a></li>
+</ul>
+</nav>
+<article>
+<section id="open-science-in-practice" class="level2">
+<h2>Open Science in Practice</h2>
+<p>Methods developed in the group are published together with their
+implementation. The software is developed in public repositories under
+open licences, tested by continuous integration and documented by
+executable demos that reproduce the results of the related publications.
+Publications are deposited open access in the institutional repository
+<a href="https://orbilu.uni.lu/profile?uid=50003363">ORBilu</a>.</p>
+</section>
+<section id="dolfiny" class="level2">
+<h2>dolfiny</h2>
+<p><a href="https://github.com/fenics-dolfiny/dolfiny">dolfiny</a>
+provides high-level convenience wrappers for DOLFINx, the computational
+environment of the <a href="https://fenicsproject.org">FEniCS
+Project</a>. DOLFINx exposes many low-level operations, from the
+handling of ghosted values to the direct interfacing of PETSc solvers.
+dolfiny combines a user-oriented interface with the performance and
+functionality of DOLFINx, FFCx, Basix and UFL, and so serves FEniCS
+enthusiasts as well as engineering researchers who want to concentrate
+on the mechanics of their problem. The package is written in Python,
+with optional interfacing to user-provided C++ kernels.</p>
+<figure>
+<a href="assets/software_dolfiny.png"
+title="Open the figure in full size"><img
+src="assets/software_dolfiny.png" title="dolfiny" style="width:22.0%"
+loading="lazy" alt="dolfiny | Logo of the open-source project." /></a>
+<figcaption><strong>dolfiny</strong> Logo of the open-source
+project.</figcaption>
+</figure>
+<ul>
+<li><strong>Role.</strong> Author and maintainer since the first commit
+in January 2020, together with Michal Habera and Paul T. Kühner; about
+480 of the 1270 commits are by Andreas Zilian.</li>
+<li><strong>Openness.</strong> Free software under the LGPL-3.0 licence,
+developed in the open on GitHub and following the git workflow of the
+FEniCS Project. The repository has been forked five times and external
+contributions are part of the project: in 2026 the demo on third-medium
+contact was developed in collaboration with Andrea Antonelli (ETH
+Zürich). Ideas for student and internship projects are published with
+the documentation.</li>
+<li><strong>Distribution.</strong> Releases on PyPI (0.8 and 0.9 in
+2024, 0.10 in 2026), multi-architecture Docker images and a Spack
+package.</li>
+<li><strong>Documentation.</strong> Rendered demos at <a
+href="https://dolfiny.uni.lu">dolfiny.uni.lu</a>: obstacle problems,
+structural optimisation, structural dynamics, hyperelasticity in
+spectral formulation, plasticity, nonlinear Naghdi shells with
+arc-length continuation, third-medium contact, dimensional analysis of
+the Navier-Stokes equations and running error analysis of the Neo-Hooke
+strain energy.</li>
+</ul>
+<section id="functionality-by-research-theme" class="level3">
+<h3>Functionality by research theme</h3>
+<ul>
+<li><strong>Nonlinear multi-field problems</strong>: block-structured
+nonlinear solvers on top of PETSc, restriction of function spaces to
+parts of the domain, a local solver for cell-wise nonlinear equations
+such as plasticity or static condensation, arc-length continuation for
+unstable structural response, eigenvalue problems via SLEPc and time
+integration schemes.</li>
+<li><strong>Optimisation</strong>: interface to the PETSc Toolkit for
+Advanced Optimization (TAO) for variational problems with constraints,
+sequential quadratic programming and sequential convex optimisation
+(MMA, CONLIN).</li>
+<li><strong>Robust computation</strong>: numerically stable closed-form
+eigenvalues of 3x3 matrices with automatic differentiation, physical
+units and dimensional analysis of variational forms, running error
+analysis in generated kernels.</li>
+<li><strong>Structures and materials</strong>: thin-walled structures by
+tangential differential calculus, non-standard formulations of 3D
+elasticity, spectral formulations of hyperelasticity and
+plasticity.</li>
+</ul>
+<p>The related research is described in <a href="research.html">Research
+Concept and Research Portfolio</a>.</p>
+</section>
+</section>
+<section id="companion-packages" class="level2">
+<h2>Companion Packages</h2>
+<p>The organisation <a
+href="https://github.com/fenics-dolfiny">fenics-dolfiny</a> hosts
+further packages, which can be used independently of dolfiny.</p>
+<ul>
+<li><a href="https://github.com/fenics-dolfiny/ufl-units">ufl-units</a>
+(MIT): physical units for UFL expressions and forms; checks dimensional
+consistency, non-dimensionalises a form and reports the dimensionless
+groups that govern the problem.</li>
+<li><a
+href="https://github.com/fenics-dolfiny/ffcx-backends">FFCx-backends</a>
+(LGPL-3.0): language backends for the FEniCS Form Compiler as plugins,
+currently C++ and, experimentally, CUDA; with Benjamin Pachev as
+external co-author.</li>
+<li><a href="https://github.com/fenics-dolfiny/rea">rea</a> (MIT):
+header-only C++ library with an arithmetic type that tracks a running
+error estimate along with each value.</li>
+<li><a href="https://github.com/fenics-dolfiny/dimless">dimless</a>
+(MIT): structured data and a Python interface for the dimensionless
+numbers of physics and engineering.</li>
+</ul>
+</section>
+<section id="contributions-to-the-fenics-project" class="level2">
+<h2>Contributions to the FEniCS Project</h2>
+<ul>
+<li>DOLFINx: correction of interior facet permutations (2024).</li>
+<li>Basix: Hellan-Herrmann-Johnson elements on triangles and tetrahedra
+(2025).</li>
+<li>symfem: Hellan-Herrmann-Johnson elements on tetrahedra (2023,
+2024).</li>
+<li>Earlier work of the group: checkpointing with XDMF and ParaView in
+DOLFIN (2018), and contributions to form compilation and code generation
+within the doctoral project of Michal Habera, who was a member of the
+FEniCS Steering Council from 2018 to 2026.</li>
+<li>From 2027: principal investigator for the University of Luxembourg,
+with J. S. Hale as co-PI, in the EuroHPC project <a
+href="https://cordis.europa.eu/project/id/101319095">FEniCS Lighthouse:
+Automating Multiphysics Finite Element Methods for Exascale</a>
+(2027–2029, coordinated by Simula Research Laboratory), which extends
+FEniCS with automated GPU acceleration for the European flagship
+supercomputers; the experimental CUDA backend of FFCx-backends is a
+first step in this direction.</li>
+</ul>
+</section>
+<section id="presentations-at-fenics-conferences" class="level2">
+<h2>Presentations at FEniCS Conferences</h2>
+<p>The group has presented at the annual FEniCS conference since 2018.
+Michal Habera received the prize for the best presentation by a postdoc
+at FEniCS 2022 in San Diego, and in 2026 he was among the twelve
+developers of the FEniCS Project honoured with the EMS/ECMI Lanczos
+Prize for Mathematical Software.</p>
+<ul>
+<li>M. Habera, P. T. Kühner, M. Croci and A. Zilian. Running after
+rounding errors: a posteriori error bounds of finite element kernels.
+FEniCS 2026, Paris, France, 2026. <a
+href="https://doi.org/10.5281/zenodo.20632491">doi.org/10.5281/zenodo.20632491</a></li>
+<li>A. Zilian, M. Habera and P. T. Kühner. What's new in dolfiny -
+high-level convenience wrappers for DOLFINx (poster). FEniCS 2026,
+Paris, France, 2026. <a
+href="https://doi.org/10.5281/zenodo.20632491">doi.org/10.5281/zenodo.20632491</a></li>
+<li>P. T. Kühner, M. Habera and A. Zilian. IMPACT - Modelling and
+optimisation of endless composite filament wound armour plates (poster).
+FEniCS 2026, Paris, France, 2026. <a
+href="https://doi.org/10.5281/zenodo.20632491">doi.org/10.5281/zenodo.20632491</a></li>
+<li>A. Zilian and M. Habera. Dimensional analysis in UFL. FEniCS 2025,
+Groningen, Netherlands, 2025. <a
+href="http://hdl.handle.net/10993/65290">hdl.handle.net/10993/65290</a></li>
+<li>M. Habera and A. Zilian. Physical units in UFL. FEniCS 2025,
+Groningen, Netherlands, 2025. <a
+href="http://hdl.handle.net/10993/65288">hdl.handle.net/10993/65288</a></li>
+<li>P. T. Kühner, M. Habera and A. Zilian. PETSc TAO support for
+optimisation problems with FEniCSx. FEniCS 2025, Groningen, Netherlands,
+2025. <a
+href="http://hdl.handle.net/10993/65289">hdl.handle.net/10993/65289</a></li>
+<li>A. Zilian. Non-standard formulations of 3D elasticity with FEniCSx.
+FEniCS 2024, Oslo, Norway, 2024. <a
+href="http://hdl.handle.net/10993/61399">hdl.handle.net/10993/61399</a></li>
+<li>A. Zilian and M. Habera. Nonlinear analysis of thin-walled
+structures based on tangential differential calculus with FEniCSx.
+FEniCS 2022, La Jolla, 2022. <a
+href="http://hdl.handle.net/10993/54222">hdl.handle.net/10993/54222</a></li>
+<li>M. Habera and A. Zilian. Nonlinear local solver. FEniCS 2022, La
+Jolla, 2022. <a
+href="http://hdl.handle.net/10993/54223">hdl.handle.net/10993/54223</a></li>
+<li>A. Zilian and M. Habera. dolfiny: Convenience wrappers for DOLFINx.
+FEniCS 2021 conference, Cambridge, United Kingdom, 2021. <a
+href="http://hdl.handle.net/10993/47422">hdl.handle.net/10993/47422</a></li>
+<li>M. Habera and A. Zilian. FFCx code generation for expressions.
+FEniCS 2021 conference, Cambridge, United Kingdom, 2021. <a
+href="https://doi.org/10.6084/m9.figshare.14495247">doi:10.6084/m9.figshare.14495247</a></li>
+<li>M. Habera and A. Zilian. Modeling of ageing concrete. FEniCS 2019
+conference, Washington DC, United States, 2019. <a
+href="https://easychair.org/smart-program/FEniCS19/2019-06-12.html">easychair.org/smart-program/FEniCS19/2019-06-12.html</a></li>
+<li>M. Habera, A. Zilian, J. Hale, C. Richardson, J. Blechta and D.
+Dave. XDMF and ParaView: checkpointing format. FEniCS 2018 conference,
+Oxford, UK, 2018. <a
+href="http://hdl.handle.net/10993/35848">hdl.handle.net/10993/35848</a></li>
+</ul>
+</section>
+<section id="software-for-teaching" class="level2">
+<h2>Software for Teaching</h2>
+<ul>
+<li>A. Zilian. <em>mafe - Educational Matlab framework for finite
+element analysis of structures</em>. v2016.1, 2016. <a
+href="http://hdl.handle.net/10993/30064">hdl.handle.net/10993/30064</a><br />
+An educational MATLAB framework for the finite element analysis of rods,
+beams, slabs and plates: static analysis and dynamic analysis in the
+frequency and time domain.</li>
+<li>The master course <em>Finite Element Analysis of Structures</em> is
+taught with Python programs that expose every step of a finite element
+analysis, from element matrices to post-processing; see <a
+href="teaching.html">Teaching Concept and Teaching Portfolio</a>.</li>
+</ul>
+</section>
+<section id="software-citations" class="level2">
+<h2>Software Citations</h2>
+<ul>
+<li>A. Zilian, M. Habera and P. T. Kühner. <em>dolfiny: high-level
+convenience wrappers for DOLFINx</em>. Version 0.10.0, open source
+(LGPL-3.0), developed since 2020, 2026. <a
+href="https://github.com/fenics-dolfiny/dolfiny">github.com/fenics-dolfiny/dolfiny</a></li>
+<li>M. Habera, A. Zilian and P. T. Kühner. <em>ufl-units: physical units
+and dimensional analysis for UFL expressions and forms</em>. Version
+1.1.0, open source (MIT), 2026. <a
+href="https://github.com/fenics-dolfiny/ufl-units">github.com/fenics-dolfiny/ufl-units</a></li>
+<li>A. Zilian, B. Pachev, M. Habera and P. T. Kühner. <em>FFCx-backends:
+language backends for the FEniCS Form Compiler</em>. Version 0.1.1, open
+source (LGPL-3.0), 2026. <a
+href="https://doi.org/10.5281/zenodo.23034915">doi:10.5281/zenodo.23034915</a></li>
+<li>M. Habera, P. T. Kühner, M. Croci and A. Zilian. <em>rea: running
+error analysis library</em>. Version 1.0.0, open source (MIT), 2026. <a
+href="https://github.com/fenics-dolfiny/rea">github.com/fenics-dolfiny/rea</a></li>
+<li>M. Habera and A. Zilian. <em>dimless: encyclopedia of dimensionless
+numbers in physics and engineering</em>. Version 0.1.0, open source
+(MIT), 2026. <a
+href="https://github.com/fenics-dolfiny/dimless">github.com/fenics-dolfiny/dimless</a></li>
+</ul>
+</section>
+</article>
+</div>
+<footer class="page-footer">
+<p>Andreas Zilian, University of Luxembourg · Status: December 2026 ·
+<a href="pdf/portfolio_zilian.pdf">Complete portfolio (PDF)</a></p>
+</footer>
+</main>
+
+</div>
+</body>
+</html>
